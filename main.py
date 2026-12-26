@@ -7,7 +7,7 @@ alive = True
 
 # Get cleaned uppercase input
 def get_choice(prompt):
-    return input(prompt + "\n> ").strip().upper()
+    return input(prompt + "\n ").strip().upper()
 
 
 # Reusable material selection
